@@ -7,7 +7,8 @@
 
 ### Dentro de 'wtwteste.API' vá no arquivo appsettings.json e coloque a SUA string de conexão local dessa forma : 
 
-<img width="1696" height="132" alt="image" src="https://github.com/user-attachments/assets/f4d38418-adb7-4285-a4c1-61a05fc6a3a8" />
+<img width="2080" height="121" alt="image" src="https://github.com/user-attachments/assets/3a92232a-9e37-476b-a5f3-7936807a3621" />
+
 
 ## PASSO 3
 
