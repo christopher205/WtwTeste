@@ -15,3 +15,7 @@
 ### No visual studio antes de rodar o projeto selecione a opção 'https' 
 
 <img width="405" height="277" alt="image" src="https://github.com/user-attachments/assets/30512b6b-b359-43f7-b608-e914b1631617" />
+
+## PASSO 4
+
+### Rode a API
