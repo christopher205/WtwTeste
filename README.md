@@ -1,7 +1,7 @@
 ## INSTRUÇÃO PARA RODAR A API COM SUCESSO
 
 ## PASSO 1
-### Baixado o projeto abra o sql management studio e execute o arquivo sql chamadado 'SQL TESTE WTW.sql'. Ele vai criar o banco, a tabela e as procedures.
+### Baixado o projeto abra o sql management studio e execute o arquivo sql chamado 'SQL TESTE WTW.sql'. Ele vai criar o banco, a tabela e as procedures.
 
 ## PASSO 2
 
